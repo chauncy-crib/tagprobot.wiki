@@ -1,1 +1,1 @@
-## Terminology
+Explain terminology.
