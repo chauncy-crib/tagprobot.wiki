@@ -1,3 +1,10 @@
+## Pixel/Tile/Cell
+
+<img src="https://github.com/chauncy-crib/tagprobot/blob/master/resources/terminology.png" width="500">
+
+[Editable link (Note that this doesn't also update this
+README)](https://docs.google.com/drawings/d/18z9lRNxtATF4BkE7FFKQNEzWvFpPLd7EQOYPj2sTDok/edit)
+
 ## Endzones
 **My Endzone**: The endzone that I want to score in.
 
