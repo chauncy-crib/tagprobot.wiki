@@ -1,0 +1,10 @@
+- Command Center: http://i.imgur.com/aBaFYDB.png  
+- Command Center Testing Map: http://maps.jukejuice.com/maptest/3307/ca
+- TagPro's bot rules: https://www.reddit.com/r/tagprobots/comments/2vtgru/how_to_prevent_unnecessary_bot_bans/
+- idk this could be useful: https://www.reddit.com/r/TagPro/comments/3ii5xq/userscript_live_map_editor_and_partially_offline/
+- Someone else's bot: https://github.com/chrahunt/tagpro-dot-bot
+- Example starter bot: https://gist.github.com/chrahunt/90d1c4aab5ad81ec4812
+- Tagpro wiki things:
+  - https://www.reddit.com/r/tagpro/wiki/modding
+  - https://www.reddit.com/r/TagPro/wiki/api
+- Machine learning? https://www.reddit.com/r/tagprobots/comments/5ptfrg/dataset_of_1900_tagpro_replays_from_the/
