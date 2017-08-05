@@ -4,10 +4,10 @@ https://www.reddit.com/r/TagPro/wiki/api#wiki_tiles
 | -------------------- | -------------------------- | ----------- |
 | 0                    | Empty space                |![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/00.0_Empty%20Space.png)
 | 1                    | Square wall                | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/01.0_Square%20wall.png)
-| 1.1                  | 45 degree wall (◣)         |
-| 1.2                  | 45 degree wall (◤)         |
-| 1.3                  | 45 degree wall (◥)         |
-| 1.4                  | 45 degree wall (◢)         |
+| 1.1                  | 45 degree wall (◣)         | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/01.1_45%20degree%20wall.png)
+| 1.2                  | 45 degree wall (◤)         | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/01.2_45%20degree%20wall.png)
+| 1.3                  | 45 degree wall (◥)         | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/01.3_45%20degree%20wall.png)
+| 1.4                  | 45 degree wall (◢)         | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/01.4_45%20degree%20wall.png)
 | 2                    | Regular floor              | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/02.0_Regular%20floor.png)
 | 3 or `redflag`       | Red flag                   | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/03.0_Red%20flag.png)
 | 3.1                  | Red flag (taken)           | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/03.1_Red%20flag%20(taken).png)
