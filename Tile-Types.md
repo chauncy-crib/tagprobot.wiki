@@ -17,17 +17,17 @@ https://www.reddit.com/r/TagPro/wiki/api#wiki_tiles
 | 5.1                  | Speedpad (inactive)        |
 | 6                    | Powerup subgroup           |
 | 6.1                  | Jukejuice                  | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/06.1_Jukejuice.png)
-| 6.2                  | Rolling bomb               |
-| 6.3                  | TagPro                     |
-| 6.4                  | Max speed                  |
+| 6.2                  | Rolling bomb               | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/06.2_Rolling%20bomb.png)
+| 6.3                  | TagPro                     | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/06.3_TagPro.png)
+| 6.4                  | Max speed                  | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/06.4_Max%20speed.png)
 | 7                    | Spike                      | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/07.0_Spike.png)
 | 8                    | Button                     | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/08.0_Button.png)
-| 9                    | Inactive gate              |
-| 9.1                  | Green gate                 |
-| 9.2                  | Red gate                   |
-| 9.3                  | Blue gate                  |
+| 9                    | Inactive gate              | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/09.0_Inactive%20gate.png)
+| 9.1                  | Green gate                 | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/09.1_Green%20gate.png)
+| 9.2                  | Red gate                   | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/09.2_Red%20gate.png)
+| 9.3                  | Blue gate                  | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/09.3_Blue%20gate.png)
 | 10                   | Bomb                       | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/10.0_Bomb.png)
-| 10.1                 | Inactive bomb              |
+| 10.1                 | Inactive bomb              | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/10.1_Inactive%20bomb.png)
 | 11                   | Red teamtile               |
 | 12                   | Blue teamtile              |
 | 13                   | Active portal              |
