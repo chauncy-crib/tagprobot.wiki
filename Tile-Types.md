@@ -1,9 +1,7 @@
-https://www.reddit.com/r/TagPro/wiki/api#wiki_tiles
-
-| API ID               | Name                       | Image       |
-| -------------------- | -------------------------- | ----------- |
-| 0                    | Empty space                |![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/00.0_Empty%20Space.png)
-| 1                    | Square wall                | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/01.0_Square%20wall.png)
+| API ID               | Name                       | Image       | Traversability |
+| -------------------- | -------------------------- | :---------: | -------------- |
+| 0                    | Empty space                |![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/00.0_Empty%20Space.png) | None
+| 1                    | Square wall                | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/01.0_Square%20wall.png) | None
 | 1.1                  | 45 degree wall (◣)         | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/01.1_45%20degree%20wall.png)
 | 1.2                  | 45 degree wall (◤)         | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/01.2_45%20degree%20wall.png)
 | 1.3                  | 45 degree wall (◥)         | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/01.3_45%20degree%20wall.png)
@@ -51,3 +49,8 @@ https://www.reddit.com/r/TagPro/wiki/api#wiki_tiles
 | `redflag`            | Red flag under score       |
 | `blueflag`           | Blue flag under score      |
 | `marsball`           | Mars ball                  | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/marsball.png)
+
+Sources:
+ - [API IDs and names](https://www.reddit.com/r/TagPro/wiki/api#wiki_tiles)
+ - [Radii]()
+ - [Images](http://tagpro.gg)
