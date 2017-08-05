@@ -13,8 +13,8 @@ https://www.reddit.com/r/TagPro/wiki/api#wiki_tiles
 | 3.1                  | Red flag (taken)           | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/03.1_Red%20flag%20(taken).png)
 | 4 or `blueflag`      | Blue flag                  | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/04.0_Blue%20flag.png)
 | 4.1                  | Blue Flag (taken)          | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/04.1_Blue%20flag%20(taken).png)
-| 5                    | Speedpad (active)          |
-| 5.1                  | Speedpad (inactive)        |
+| 5                    | Speedpad (active)          | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/05.0_Speedpad%20(active).png)
+| 5.1                  | Speedpad (inactive)        | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/05.1_Speedpad%20(inactive).png)
 | 6                    | Powerup subgroup           |
 | 6.1                  | Jukejuice                  | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/06.1_Jukejuice.png)
 | 6.2                  | Rolling bomb               | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/06.2_Rolling%20bomb.png)
