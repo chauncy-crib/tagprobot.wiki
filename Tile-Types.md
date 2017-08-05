@@ -1,6 +1,6 @@
 https://www.reddit.com/r/TagPro/wiki/api#wiki_tiles
 
-| API ID               | API Name                   | Image       |
+| API ID               | Name                       | Image       |
 | -------------------- | -------------------------- | ----------- |
 | 0                    | Empty space                |![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/00.0_Empty%20Space.png)
 | 1                    | Square wall                | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/01.0_Square%20wall.png)
