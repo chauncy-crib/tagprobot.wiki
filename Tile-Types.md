@@ -8,11 +8,11 @@ https://www.reddit.com/r/TagPro/wiki/api#wiki_tiles
 | 1.2                  | 45 degree wall (◤)         |
 | 1.3                  | 45 degree wall (◥)         |
 | 1.4                  | 45 degree wall (◢)         |
-| 2                    | Regular floor              |
+| 2                    | Regular floor              | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/02.0_Regular%20floor.png)
 | 3 or `redflag`       | Red flag                   | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/03.0_Red%20flag.png)
-| 3.1                  | Red flag (taken)           |
+| 3.1                  | Red flag (taken)           | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/03.1_Red%20flag%20(taken).png)
 | 4 or `blueflag`      | Blue flag                  | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/04.0_Blue%20flag.png)
-| 4.1                  | Blue Flag (taken)          |
+| 4.1                  | Blue Flag (taken)          | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/04.1_Blue%20flag%20(taken).png)
 | 5                    | Speedpad (active)          |
 | 5.1                  | Speedpad (inactive)        |
 | 6                    | Powerup subgroup           |
@@ -21,7 +21,7 @@ https://www.reddit.com/r/TagPro/wiki/api#wiki_tiles
 | 6.3                  | TagPro                     |
 | 6.4                  | Max speed                  |
 | 7                    | Spike                      | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/07.0_Spike.png)
-| 8                    | Button                     |
+| 8                    | Button                     | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/08.0_Button.png)
 | 9                    | Inactive gate              |
 | 9.1                  | Green gate                 |
 | 9.2                  | Red gate                   |
@@ -32,12 +32,12 @@ https://www.reddit.com/r/TagPro/wiki/api#wiki_tiles
 | 12                   | Blue teamtile              |
 | 13                   | Active portal              |
 | 13.1                 | Inactive portal            |
-| 14                   | Speedpad (red) (active)    |
-| 14.1                 | Speedpad (red) (inactive)  |
-| 15                   | Speedpad (blue) (active)   |
-| 15.1                 | Speedpad (blue) (inactive) |
+| 14                   | Speedpad (red) (active)    | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/14.0_Speedpad%20(red)%20(active).png)
+| 14.1                 | Speedpad (red) (inactive)  | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/14.1_Speedpad%20(red)%20(inactive).png)
+| 15                   | Speedpad (blue) (active)   | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/15.0_Speedpad%20(blue)%20(active).png)
+| 15.1                 | Speedpad (blue) (inactive) | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/15.1_Speedpad%20(blue)%20(inactive).png)
 | 16 or `yellowflag`   | Yellow flag                | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/16.0_Yellow%20flag.png)
-| 16.1                 | Yellow flag (taken)        |
+| 16.1                 | Yellow flag (taken)        | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/16.1_Yellow%20flag%20(taken).png)
 | 17                   | Red endzone                |
 | 18                   | Blue endzone               |
 | 19 or `redpotato`    | Red potato                 |
