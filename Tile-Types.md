@@ -26,7 +26,7 @@ https://www.reddit.com/r/TagPro/wiki/api#wiki_tiles
 | 9.1                  | Green gate                 |
 | 9.2                  | Red gate                   |
 | 9.3                  | Blue gate                  |
-| 10                   | Bomb                       |
+| 10                   | Bomb                       | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/10_Bomb.png)
 | 10.1                 | Inactive bomb              |
 | 11                   | Red teamtile               |
 | 12                   | Blue teamtile              |
@@ -36,18 +36,18 @@ https://www.reddit.com/r/TagPro/wiki/api#wiki_tiles
 | 14.1                 | Speedpad (red) (inactive)  |
 | 15                   | Speedpad (blue) (active)   |
 | 15.1                 | Speedpad (blue) (inactive) |
-| 16 or `yellowflag`   | Yellow flag
-| 16.1                 | Yellow flag (taken)
-| 17                   | Red endzone
-| 18                   | Blue endzone
-| 19 or `redpotato`    | Red potato
-| 19.1                 | Red potato (taken)
-| 20 or `bluepotato`   | Blue potato
-| 20.1                 | Blue potato (taken)
-| 21 or `yellowpotato` | Yellow potato
-| 21.1                 | Yellow potato (taken)
-| `redball`            | Red ball
-| `blueball`           | Blue ball
-| `redflag`            | Red flag under score
-| `blueflag`           | Blue flag under score
-| `marsball`           | Mars ball
+| 16 or `yellowflag`   | Yellow flag                | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/16_Yellow%20flag.png)
+| 16.1                 | Yellow flag (taken)        |
+| 17                   | Red endzone                |
+| 18                   | Blue endzone               |
+| 19 or `redpotato`    | Red potato                 |
+| 19.1                 | Red potato (taken)         |
+| 20 or `bluepotato`   | Blue potato                |
+| 20.1                 | Blue potato (taken)        |
+| 21 or `yellowpotato` | Yellow potato              |
+| 21.1                 | Yellow potato (taken)      |
+| `redball`            | Red ball                   | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/redball_Red%20ball.png)
+| `blueball`           | Blue ball                  | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/blueball_Blue%20ball.png)
+| `redflag`            | Red flag under score       |
+| `blueflag`           | Blue flag under score      |
+| `marsball`           | Mars ball                  |
