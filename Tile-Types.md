@@ -9,9 +9,9 @@ https://www.reddit.com/r/TagPro/wiki/api#wiki_tiles
 | 1.3                  | 45 degree wall (◥)         |
 | 1.4                  | 45 degree wall (◢)         |
 | 2                    | Regular floor              |
-| 3 or `redflag`       | Red flag                   | ~[](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/03_Red%20flag.png)
+| 3 or `redflag`       | Red flag                   | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/03_Red%20flag.png)
 | 3.1                  | Red flag (taken)           |
-| 4 or `blueflag`      | Blue flag                  | ~[](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/04_Blue%20flag.png)
+| 4 or `blueflag`      | Blue flag                  | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/04_Blue%20flag.png)
 | 4.1                  | Blue Flag (taken)          |
 | 5                    | Speedpad (active)          |
 | 5.1                  | Speedpad (inactive)        |
