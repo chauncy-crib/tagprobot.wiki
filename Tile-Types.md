@@ -52,5 +52,5 @@
 
 Sources:
  - [API IDs and names](https://www.reddit.com/r/TagPro/wiki/api#wiki_tiles)
- - [Radii]()
+ - [Radii](https://www.reddit.com/r/TagPro/comments/1zk67z/what_exactly_are_the_pixel_perfect_dimensions/)
  - [Images](http://tagpro.gg)
