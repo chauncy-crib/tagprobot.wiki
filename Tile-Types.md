@@ -50,4 +50,4 @@ https://www.reddit.com/r/TagPro/wiki/api#wiki_tiles
 | `blueball`           | Blue ball                  | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/blueball_Blue%20ball.png)
 | `redflag`            | Red flag under score       |
 | `blueflag`           | Blue flag under score      |
-| `marsball`           | Mars ball                  |
+| `marsball`           | Mars ball                  | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/marsball.png)
