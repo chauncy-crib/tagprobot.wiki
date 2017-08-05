@@ -40,12 +40,12 @@ https://www.reddit.com/r/TagPro/wiki/api#wiki_tiles
 | 16.1                 | Yellow flag (taken)        | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/16.1_Yellow%20flag%20(taken).png)
 | 17                   | Red endzone                | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/17.0_Red%20endzone.png)
 | 18                   | Blue endzone               | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/18.0_Blue%20endzone.png)
-| 19 or `redpotato`    | Red potato                 |
-| 19.1                 | Red potato (taken)         |
-| 20 or `bluepotato`   | Blue potato                |
-| 20.1                 | Blue potato (taken)        |
-| 21 or `yellowpotato` | Yellow potato              |
-| 21.1                 | Yellow potato (taken)      |
+| 19 or `redpotato`    | Red potato                 | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/19.0_Red%20potato.png)
+| 19.1                 | Red potato (taken)         | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/19.1_Red%20potato%20(taken).png)
+| 20 or `bluepotato`   | Blue potato                | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/20.0_Blue%20potato.png)
+| 20.1                 | Blue potato (taken)        | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/20.1_Blue%20potato%20(taken).png)
+| 21 or `yellowpotato` | Yellow potato              | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/21.0_Yellow%20potato.png)
+| 21.1                 | Yellow potato (taken)      | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/21.1_Yellow%20potato.%20(taken)png)
 | `redball`            | Red ball                   | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/redball_Red%20ball.png)
 | `blueball`           | Blue ball                  | ![](https://github.com/chauncy-crib/tagprobot/blob/101-wiki-tiletypes/resources/tile_images/blueball_Blue%20ball.png)
 | `redflag`            | Red flag under score       |
