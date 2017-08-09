@@ -5,11 +5,11 @@ We have created a standard function that checks to make sure a given statement i
 All assert messages should state the current state of things if an error is thrown and should in almost all cases include the word `not`.
 
 #### Examples:
-If a variable x must be greater than or equal to variable y:
+If a variable `x` must be greater than or equal to variable `y`:
 
 `assert(x >= y, 'x is less than y');`
 
-If a variable x must be even:
+If a variable `x` must be even:
 
 `assert(x % 2 === 0, 'x is not even');`
 
