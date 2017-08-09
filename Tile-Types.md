@@ -7,9 +7,9 @@
 | 1.3                  | 45 degree wall (◥)         | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/01.3_45%20degree%20wall.png) | Limited | Limited |
 | 1.4                  | 45 degree wall (◢)         | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/01.4_45%20degree%20wall.png) | Limited | Limited |
 | 2                    | Regular floor              | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/02.0_Regular%20floor.png) | Unlimited | Unlimited |
-| 3 or `redflag`       | Red flag                   | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/03.0_Red%20flag.png) | Unlimited | Limited, `radius=15` |
+| 3 or `redflag`       | Red flag                   | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/03.0_Red%20flag.png) | Unlimited | Unlimited |
 | 3.1                  | Red flag (taken)           | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/03.1_Red%20flag%20(taken).png) | Unlimited | Unlimited |
-| 4 or `blueflag`      | Blue flag                  | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/04.0_Blue%20flag.png) | Limited, `radius=15` | Unlimited |
+| 4 or `blueflag`      | Blue flag                  | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/04.0_Blue%20flag.png) | Unlimited | Unlimited |
 | 4.1                  | Blue Flag (taken)          | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/04.1_Blue%20flag%20(taken).png) | Unlimited | Unlimited |
 | 5                    | Speedpad (active)          | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/05.0_Speedpad%20(active).png) | Limited, `radius=15` | Limited, `radius=15` |
 | 5.1                  | Speedpad (inactive)        | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/05.1_Speedpad%20(inactive).png) | Unlimited | Unlimited |
@@ -34,7 +34,7 @@
 | 14.1                 | Speedpad (red) (inactive)  | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/14.1_Speedpad%20(red)%20(inactive).png) | Unlimited | Unlimited |
 | 15                   | Speedpad (blue) (active)   | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/15.0_Speedpad%20(blue)%20(active).png) | Unlimited | Limited, `radius=15` |
 | 15.1                 | Speedpad (blue) (inactive) | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/15.1_Speedpad%20(blue)%20(inactive).png) | Unlimited | Unlimited
-| 16 or `yellowflag`   | Yellow flag                | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/16.0_Yellow%20flag.png) | Limited, `radius=15` | Limited, `radius=15` |
+| 16 or `yellowflag`   | Yellow flag                | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/16.0_Yellow%20flag.png) | Unlimited | Unlimited |
 | 16.1                 | Yellow flag (taken)        | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/16.1_Yellow%20flag%20(taken).png) | Unlimited | Unlimited |
 | 17                   | Red endzone                | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/17.0_Red%20endzone.png) | Unlimited | Unlimited |
 | 18                   | Blue endzone               | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/18.0_Blue%20endzone.png) | Unlimited | Unlimited
