@@ -38,11 +38,11 @@
 | 16.1                 | Yellow flag (taken)        | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/16.1_Yellow%20flag%20(taken).png) | Unlimited | Unlimited |
 | 17                   | Red endzone                | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/17.0_Red%20endzone.png) | Unlimited | Unlimited |
 | 18                   | Blue endzone               | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/18.0_Blue%20endzone.png) | Unlimited | Unlimited
-| 19 or `redpotato`    | Red potato                 | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/19.0_Red%20potato.png) | Unlimited | Limited |
+| 19 or `redpotato`    | Red potato                 | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/19.0_Red%20potato.png) | Unlimited | Unlimited |
 | 19.1                 | Red potato (taken)         | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/19.1_Red%20potato%20(taken).png) | Unlimited | Unlimited |
-| 20 or `bluepotato`   | Blue potato                | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/20.0_Blue%20potato.png) | Limited | Unlimited |
+| 20 or `bluepotato`   | Blue potato                | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/20.0_Blue%20potato.png) | Unlimited | Unlimited |
 | 20.1                 | Blue potato (taken)        | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/20.1_Blue%20potato%20(taken).png) | Unlimited | Unlimited |
-| 21 or `yellowpotato` | Yellow potato              | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/21.0_Yellow%20potato.png) | Limited | Limited |
+| 21 or `yellowpotato` | Yellow potato              | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/21.0_Yellow%20potato.png) | Unlimited | Unlimited |
 | 21.1                 | Yellow potato (taken)      | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/21.1_Yellow%20potato.%20(taken)png) | Unlimited | Unlimited |
 | `redball`            | Red ball                   | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/redball_Red%20ball.png) | Limited, `radius=19` | Limited, `radius=19` |
 | `blueball`           | Blue ball                  | ![](https://github.com/chauncy-crib/tagprobot/blob/master/resources/tile_images/blueball_Blue%20ball.png) | Limited, `radius=19` | Limited, `radius=19` |
