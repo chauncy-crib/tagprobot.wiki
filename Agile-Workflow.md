@@ -7,4 +7,4 @@
 - **new feature:** a new functionality
 - **enhancement:** like a new feature, but less feature-y
 - **documentation:** additional clarification of an existing feature
-- **style:** a non-functional change in how the code looks
+- **style:** a non-functional change in the look of the code
