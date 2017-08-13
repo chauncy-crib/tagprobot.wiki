@@ -4,6 +4,7 @@
 1 m = 2.5 t
 
 **Max default speed:** 2.5 t/s
+
 **Max speed on a team tile:** 4.5 t/s
 
 Sources:
