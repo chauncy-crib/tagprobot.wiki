@@ -1,5 +1,3 @@
-First, let's aim to compete in the single-flag map "Command Center". Tentative competition date is in two weeks.
-
 ## Goal 0: Infrastructure
  - [x] Get connected to the TagPro API
  - [x] potentially use https://github.com/chrahunt/tagpro-dot-bot
