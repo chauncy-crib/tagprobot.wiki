@@ -3,6 +3,7 @@
 #### Labels
 
 - **bug:** code does not function as intended
+- **concern:** less severe than a **bug**, could become a **bug** in the future
 - **new feature:** an entirely new functionality
 - **enhancement:** a modification of something that was once a **new feature**
 - **unit-testing:** pertaining to unit tests
