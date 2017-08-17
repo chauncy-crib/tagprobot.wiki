@@ -4,4 +4,5 @@ First, some constants to define our runtime(s) in terms of:
 - **P** - The number of permanently non-traversable tiles
 - **E** - The number of temporarily non-traversable tiles
 - **S** - The number of temporarily non-traversable tiles that have transitioned state.
+- **A** - The length of the path our bot has calculated
 - **CPTL**/**PPCL** - Defined throughout project
