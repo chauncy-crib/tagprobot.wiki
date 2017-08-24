@@ -24,3 +24,4 @@ For example,
 // @require       file:/home/skelly1/Documents/tpb/tagprobot/public/bundle.js
 // ==/UserScript==
 ```
+Hit save on your user script. Now every time you run the website indicated in the `@include`, Tampermonkey should read from your local specified file. **Note:** this will take ever so slightly longer than hard-coding a user script into the Tampermonkey editor, though I doubt this delay will cause any problems
