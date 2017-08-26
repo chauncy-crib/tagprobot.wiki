@@ -1,4 +1,4 @@
-## Commit messages
+## Commit Messages
 
 https://github.com/erlang/otp/wiki/writing-good-commit-messages
 
