@@ -2,6 +2,8 @@
 
 https://github.com/erlang/otp/wiki/writing-good-commit-messages
 
+[Simple present tense only!](http://www.ef.edu/english-resources/english-grammar/verbs/)
+
 ## Assertions
 
 We have created a standard function that checks to make sure a given statement is true and, if not, throws an error with a specified message.
