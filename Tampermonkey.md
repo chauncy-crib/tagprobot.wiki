@@ -4,7 +4,8 @@ Tampermonkey is a Google Chrome extension that can be found [here](https://chrom
 
 ## Setup Tampermonkey to Auto-Pull from a Local File
 
-First, you have to allow Tampermonkey to have access to local files. Go to your Google Chrome extension settings for Tampermonkey and check `Allow access to file URLs`. Now, open your Tampermonkey Dashboard, create a new user script, and paste the following code:
+- Allow Tampermonkey to have access to local files. Go to your Google Chrome extension settings for Tampermonkey and check `Allow access to file URLs`.
+- Open your Tampermonkey Dashboard, create a new user script, and paste the following code:
 ```
 // ==UserScript==
 // @name          Chauncy-Crib TagproBot
