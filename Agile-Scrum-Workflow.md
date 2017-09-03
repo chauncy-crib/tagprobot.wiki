@@ -1,9 +1,9 @@
 This is an working documentation of the workflow that we enforce for ourselves.
 
-Navigate:
- - [Sprints](#sprints)
- - [Board/Issue/PR Logistics](#boardissuepr-logistics)
- - [Code Review](#code-review)
+### Table of Contents
+- [Sprints](#sprints)
+- [Board/Issue/PR Logistics](#boardissuepr-logistics)
+- [Code Review](#code-review)
 
 ## Sprints
 Sprints shall last 2 weeks (plus or minus two days).
