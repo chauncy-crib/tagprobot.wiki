@@ -1,8 +1,9 @@
 ## Commit Messages
+[Simple present tense only.](http://www.ef.edu/english-resources/english-grammar/verbs/)
 
-https://github.com/erlang/otp/wiki/writing-good-commit-messages
+Precede each message with the issue number and a colon, ex. "180: add chat function".
 
-[Simple present tense only!](http://www.ef.edu/english-resources/english-grammar/verbs/)
+[Background reading](https://github.com/erlang/otp/wiki/writing-good-commit-messages)
 
 ## Assertions
 
