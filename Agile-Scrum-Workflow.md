@@ -13,7 +13,7 @@ Each sprint begins with a sprint planning session.  Issues are assigned to speci
 #### Point Estimation
 Each card shall be estimated using a fibonacci point system.  To estimate, first the details of implementing the card are briefly discussed.  Each person independently uses the point scale to assign a point value to the card, and everyone reveals their estimates simultaneously.  A consensus is come to (through rough averaging or discussion) and the final point value is added to the card.
 
-Estimate values shall always be one of the five discrete values: 1, 2, 3, 5, 8. The point values are relative to each other but not relative to real time measurements.  For example, 2-point card is estimated to take twice as long as a 1-point card, but no real man-hour measurement is commented upon.
+Estimate values shall always be one of the five discrete values: 1, 2, 3, 5, 8.  If a card seems to be an 8, try to separate into smaller cards if possible.  The point values are relative to each other but not relative to real time measurements.  For example, 2-point card is estimated to take twice as long as a 1-point card, but no real man-hour measurement is commented upon.
 
 ### During the sprint
 No unplanned issues shall be worked on by anyone before their planned issues are finished.  Exceptions include:
