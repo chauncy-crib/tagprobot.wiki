@@ -1,5 +1,5 @@
 ## Commit Messages
-[Simple present tense only.](http://www.ef.edu/english-resources/english-grammar/verbs/) Ex. "127: add new feature", not "127: added new feature" nor "127: adding new feature".
+[Simple present tense only.](http://www.ef.edu/english-resources/english-grammar/verbs/) Ex. "127: add new feature". Not "127: added new feature" nor "127: adding new feature".
 
 Precede each message with the issue number and a colon, ex. "180: add chat function".
 
