@@ -13,14 +13,7 @@ Each sprint begins with a sprint planning session.  Issues are assigned to speci
 #### Point Estimation
 Each card shall be estimated using a fibonacci point system.  To estimate, first the details of implementing the card are briefly discussed.  Each person independently uses the point scale to assign a point value to the card, and everyone reveals their estimates simultaneously.  A consensus is come to (through rough averaging or discussion) and the final point value is added to the card.
 
-##### Rough Point Scale Guidelines
-* **1**: This is a quick card.
-* **2**: This will take a bit of time.
-* **3**: This will take a good amount of time.
-* **5**: This will take a substantial amount of time.
-* **8**: This should be broken down into multiple cards.
-
-Estimates shall not be any number other than the five discrete values above. The points are relative to each other but not relative to real time measurements.  For example, 2-point card is estimated to take twice as long as a 1-point card, but no real man-hour measurement is commented upon.
+Estimate values shall always be one of the five discrete values: 1, 2, 3, 5, 8. The point values are relative to each other but not relative to real time measurements.  For example, 2-point card is estimated to take twice as long as a 1-point card, but no real man-hour measurement is commented upon.
 
 ### During the sprint
 No unplanned issues shall be worked on by anyone before their planned issues are finished.  Exceptions include:
@@ -66,7 +59,7 @@ Issues should be labelled properly as per the below convention:
 - **not code:** requires no change to the code base to complete
 
 ### Branches
-Branches shall be named with the issue number first, and then a short (2-5 words) name describing the issue.  Ex "180/chat-delay-order" or "180-chat-delay-order"
+Branches shall be named with the issue number first, and then a short (2-5 words) name describing the issue.  Ex "180-chat-delay-order"
 
 ### Pull Requests
 PRs should be named with the appropriate card number and title as follows: "[number]: [title]".  "Closes #[number]" should appear in the description of the PR, in addition to a high-level explanation of the diff if the PR is large or confusing.  To request a code review, add at least two other people as assignees to the PR.  If you are not finished with the code but could benefit from an intermediate look at the code so far, add someone as a reviewer.
