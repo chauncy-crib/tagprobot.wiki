@@ -66,7 +66,7 @@ Issues should be labelled properly as per the below convention:
 - **not code:** requires no change to the code base to complete
 
 ### Branches
-Branches shall be named with the issue number first, and then a short (2-5 words) name describing the issue.  Ex "180/chat-delay-order"
+Branches shall be named with the issue number first, and then a short (2-5 words) name describing the issue.  Ex "180/chat-delay-order" or "180-chat-delay-order"
 
 ### Pull Requests
 PRs should be named with the appropriate card number and title as follows: "[number]: [title]".  "Closes #[number]" should appear in the description of the PR, in addition to a high-level explanation of the diff if the PR is large or confusing.  To request a code review, add at least two other people as assignees to the PR.  If you are not finished with the code but could benefit from an intermediate look at the code so far, add someone as a reviewer.
