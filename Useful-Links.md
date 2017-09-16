@@ -8,3 +8,4 @@
   - https://www.reddit.com/r/tagpro/wiki/modding
   - https://www.reddit.com/r/TagPro/wiki/api
 - Machine learning? https://www.reddit.com/r/tagprobots/comments/5ptfrg/dataset_of_1900_tagpro_replays_from_the/
+- Write up on the physics of tagpro: https://www.reddit.com/r/TagPro/comments/4gzg88/tagpro_max_speed_question/
