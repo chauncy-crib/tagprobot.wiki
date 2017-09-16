@@ -1,7 +1,7 @@
 ## Installation
 1. [Install nvm](https://github.com/creationix/nvm#install-script) to manage your node versions.
 2. Restart your bash session and install node using nvm: `nvm install node`
-3. In this directory, install the node packages, including webpack: `npm install`
+3. In the root directory of this repo, install the node packages, including webpack: `npm install`
 
 ## Testing the App
 - Run `npm test`. This will run all the unit tests.
