@@ -1,6 +1,6 @@
 ## Pixel/Tile/Cell/Grid
 
-<img src="https://github.com/chauncy-crib/tagprobot/blob/master/resources/terminology.png" width="500">
+<img src="https://github.com/chauncy-crib/tagprobot-resources/blob/master/terminology.png" width="500">
 
 [Editable link (Note that this doesn't also update the resources/terminology.png file)](https://docs.google.com/drawings/d/18z9lRNxtATF4BkE7FFKQNEzWvFpPLd7EQOYPj2sTDok/edit)
 
