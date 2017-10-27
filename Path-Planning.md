@@ -14,4 +14,4 @@ We use the traversability-boundary and perform a Delaunay triangulation to creat
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Delaunay_circumcircles_vectorial.svg/500px-Delaunay_circumcircles_vectorial.svg.png)
 
-Our particular Delaunay implementation comes from [this paper](http://www.cs.uu.nl/geobook/interpolation.pdf).
+Our particular Delaunay implementation comes from [this paper](http://www.cs.uu.nl/geobook/interpolation.pdf). The shapes resulting are known as **polygons**.
