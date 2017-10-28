@@ -25,7 +25,7 @@ Our particular Delaunay implementation comes from [this paper](http://www.cs.uu.
 
 ## Poly-points
 
-The center-of-mass of each polygon is known as a **poly-point**
+The center-of-mass of each polygon is known as a **poly-point**.
 
 ## Poly-point A-star
 
