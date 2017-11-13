@@ -5,6 +5,7 @@ First, some constants to define our runtime(s) in terms of:
 - **M** - The number of temporarily non-traversable tiles
 - **S** - The number of temporarily non-traversable tiles that have transitioned state.
 - **A** - The length of the path our bot has calculated
+- **B** - The length of the enemy path our bot has calculated
 - **CPTL**/**PPCL** - Defined throughout project
 - **E** - The number of edges in a graph object
 - **V** - The number of vertices in a graph object
