@@ -17,7 +17,9 @@
 To run the bot in tagpro, you must first install and setup Tampermonkey in your browser of choice. Go to https://tampermonkey.net/ for the download.
 
 ### Setup Tampermonkey to Auto-Pull from a Local File
-- Allow Tampermonkey to have access to local files. Go to your Google Chrome extension settings for Tampermonkey and check `Allow access to file URLs`.
+- Allow Tampermonkey to have access to local files.
+  - **Google Chrome:** edit your extension settings for Tampermonkey and check `Allow access to file URLs`.
+  - **Firefox:** within Tampermonkey, go to settings, under `General` set `Config mode` to `Advanced`, then under `Security` set `Allow scripts to access local files` to `Externals (@require and @resource)`.
 - Open your Tampermonkey Dashboard, create a new user script, and paste the following code:
 ```
 // ==UserScript==
