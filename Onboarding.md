@@ -14,7 +14,7 @@
 - You can append `:once` to the previous command to run webpack without watching the files for changes.
 
 ## Install Tampermonkey
-To run the bot in tagpro, you must first install and setup Tampermonkey in your browser of choice. Go to tampermonkey.net for the download.
+To run the bot in tagpro, you must first install and setup Tampermonkey in your browser of choice. Go to https://tampermonkey.net/ for the download.
 
 ### Setup Tampermonkey to Auto-Pull from a Local File
 - Allow Tampermonkey to have access to local files. Go to your Google Chrome extension settings for Tampermonkey and check `Allow access to file URLs`.
