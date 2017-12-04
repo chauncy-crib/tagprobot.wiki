@@ -1,5 +1,5 @@
 - Command Center: http://i.imgur.com/aBaFYDB.png  
-- Command Center Testing Map: http://maps.jukejuice.com/maptest/3307/ca
+- Command Center Testing Map: http://unfortunate-maps.jukejuice.com/show/278
 - TagPro's bot rules: https://www.reddit.com/r/tagprobots/comments/2vtgru/how_to_prevent_unnecessary_bot_bans/
 - idk this could be useful: https://www.reddit.com/r/TagPro/comments/3ii5xq/userscript_live_map_editor_and_partially_offline/
 - Someone else's bot: https://github.com/chrahunt/tagpro-dot-bot
