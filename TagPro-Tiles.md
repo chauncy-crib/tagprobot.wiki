@@ -43,7 +43,7 @@
 | 20 or `bluepotato`   | Blue potato                | ![](https://github.com/chauncy-crib/tagprobot-resources/blob/master/tile_images/20.0_Blue%20potato.png) | Unlimited | Unlimited |
 | 20.1                 | Blue potato (taken)        | ![](https://github.com/chauncy-crib/tagprobot-resources/blob/master/tile_images/20.1_Blue%20potato%20(taken).png) | Unlimited | Unlimited |
 | 21 or `yellowpotato` | Yellow potato              | ![](https://github.com/chauncy-crib/tagprobot-resources/blob/master/tile_images/21.0_Yellow%20potato.png) | Unlimited | Unlimited |
-| 21.1                 | Yellow potato (taken)      | ![](https://github.com/chauncy-crib/tagprobot-resources/blob/master/tile_images/21.1_Yellow%20potato.%20(taken)png) | Unlimited | Unlimited |
+| 21.1                 | Yellow potato (taken)      | ![](https://github.com/chauncy-crib/tagprobot-resources/blob/master/tile_images/21.1_Yellow%20potato%20(taken).png) | Unlimited | Unlimited |
 | 22                   | Gravity well               | ![](https://github.com/chauncy-crib/tagprobot-resources/blob/master/tile_images/22.0_Gravity%20well.png)            | None | None |
 | `redball`            | Red ball                   | ![](https://github.com/chauncy-crib/tagprobot-resources/blob/master/tile_images/redball_Red%20ball.png) | Limited, `radius=19` | Limited, `radius=19` |
 | `blueball`           | Blue ball                  | ![](https://github.com/chauncy-crib/tagprobot-resources/blob/master/tile_images/blueball_Blue%20ball.png) | Limited, `radius=19` | Limited, `radius=19` |
