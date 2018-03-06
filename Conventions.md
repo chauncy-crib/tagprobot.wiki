@@ -5,6 +5,8 @@ Precede each message with the issue number and a colon, ex. "180: add chat funct
 
 [Background reading](https://github.com/erlang/otp/wiki/writing-good-commit-messages)
 
+When referring to a class method, use the following format: "192: update ClassName.method to run more efficiently"
+
 ## Assertions
 
 We have created a standard function that checks to make sure a given statement is true and, if not, throws an error with a specified message.
