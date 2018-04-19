@@ -13,7 +13,7 @@ We have created a standard function that checks to make sure a given statement i
 
 All assert messages should state the current state of things if an error is thrown and should in almost all cases include the word `not`.
 
-#### Examples:
+### Examples:
 If a variable `x` must be greater than or equal to variable `y`:
 
 `assert(x >= y, 'x is less than y');`
