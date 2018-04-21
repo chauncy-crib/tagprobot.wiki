@@ -1,19 +1,10 @@
-## Commit Messages
-[Simple present tense only.](http://www.ef.edu/english-resources/english-grammar/verbs/) Ex. "127: add new feature". Not "127: added new feature" nor "127: adding new feature".
-
-Precede each message with the issue number and a colon, ex. "180: add chat function".
-
-[Background reading](https://github.com/erlang/otp/wiki/writing-good-commit-messages)
-
-When referring to a class method, use the following format: "192: update ClassName.method() to run more efficiently"
-
-## Assertions
+## Asserts
 
 We have created a standard function that checks to make sure a given statement is true and, if not, throws an error with a specified message.
 
 All assert messages should state the current state of things if an error is thrown and should in almost all cases include the word `not`.
 
-### Examples:
+### Examples
 If a variable `x` must be greater than or equal to variable `y`:
 
 `assert(x >= y, 'x is less than y');`
@@ -23,3 +14,125 @@ If a variable `x` must be even:
 `assert(x % 2 === 0, 'x is not even');`
 
 Note that in this example, the assert does not say `x is odd`.
+
+## Comments
+
+### New-Line vs. In-Line
+
+Prefer in-line comments to new-line comments, unless the in-line comment would push the line over the 100 character limit.
+
+#### Examples
+
+```javascript
+// Double the value of baz bar times
+for (let foo = 0; foo < bar; foo++) {
+  baz *= 2; // double baz
+}
+```
+
+### Capitalization
+
+Capitalize new-line comments. Do not capitalize in-line comments
+
+### Function Docstrings
+
+Follow the JSDoc convention for function-level comments.
+
+#### Examples
+
+See JSDoc's conventions on [param](http://usejsdoc.org/tags-param.html) and [return](http://usejsdoc.org/tags-returns.html).
+
+### Indentation
+
+If a comment requires multiple lines, indent all lines after the first line by one level. This includes function-level documentation.
+
+#### Examples
+
+The new-line comment below spans multiple lines and so indents by one level after the first line.
+
+```javascript
+// For each of the 6 edges, either merge together the edges that lay in line with it (ie, this
+//   edge connects two edges separated by one tile) or break them apart (if an edge lays across an
+//   edge in the unmerged graph which doesn't exist)
+```
+
+The function-level comment below indents by one level for multi-line entries.
+
+```javascript
+/**
+* @param {(number|null)} chatData.from - the index of the player who sent the message or null if
+*   the message is a system message
+* @param {string} chatData.message - the message sent
+* @param {string} chatData.to - the recipients of the message ('all', 'team', or 'group')
+* @param {string} chatData.c - the hex representation of the color to change the text to (for
+*   example for flair awards)
+* @param {boolean} chatData.mod - true if sender of message is a mod
+*/
+```
+
+## Commit Messages
+* Precede each message with the issue number and a colon.
+* Start each commit message with a verb in the [simple present tense](http://www.ef.edu/english-resources/english-grammar/verbs/).
+* Refer to class methods in the format of `ClassName.methodName()`.
+
+#### Examples
+
+The commit message below starts with the issue number and a colon, followed by the commit description.
+
+```
+180: add chat function
+```
+
+The commit message below uses the simple present tense of the verb `add` (not `added` or `adding`).
+
+```
+127: add new feature
+```
+
+The commit message below refers to a class method in the format of `ClassName.methodName()`.
+
+```
+192: update Fruit.eat() to run more efficiently
+```
+
+## Tests
+
+### Nesting
+
+* All tests should be nested, even if there is only a single test within the nested scope. This makes it easier to add additional tests later.
+* Only the inner-level tests themselves should be ended with `test.end()`. The outer-level test scope should not be ended.
+* Inner-level test scopes should be separated by a new line.
+
+#### Examples
+
+The test below is nested, even though there is only a single test within the nested scope.
+
+```javascript
+test('functionName()', tester => {
+  tester.test('test case description', t => {
+    ...
+    t.end();
+  });
+});
+```
+
+Below, only the inner-level test scopes are ended (the outer level `tester` scope is not ended) and each inner-level test scope is separated by a new line.
+
+```javascript
+test('functionName()', tester => {
+  tester.test('test case 1 description', t => {
+    ...
+    t.end();
+  });
+
+  tester.test('test case 2 description', t => {
+    ...
+    t.end();
+  });
+
+  tester.test('test case 3 description', t => {
+    ...
+    t.end();
+  });
+});
+```
