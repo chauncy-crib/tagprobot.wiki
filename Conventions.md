@@ -1,6 +1,8 @@
 ## Table of Contents
 
 [Asserts](#Asserts)
+[Comments](#Comments)
+[Commit Messages](#Commit Message)
 
 ## Asserts
 
