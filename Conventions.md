@@ -1,8 +1,14 @@
 ## Table of Contents
 
-[Asserts](#Asserts)
-[Comments](#Comments)
-[Commit Messages](#Commit Message)
+* [Asserts](#asserts)
+* [Comments](#comments)
+  * [New-Line vs. In-Line](#new-line-vs-in-line)
+  * [Capitalization](#capitalization)
+  * [Function Docstrings](#function-docstrings)
+  * [Indentation](#indentation)
+* [Commit Messages](#commit-messages)
+* [Tests](#tests)
+  * [Nesting](#nesting)
 
 ## Asserts
 
