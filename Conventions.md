@@ -111,13 +111,13 @@ The commit message below refers to a class method in the format of `ClassName.me
 
 ### Nesting
 
-* All tests should be nested, even if there is only a single test within the nested scope. This makes it easier to add additional tests later.
+* All tests should be nested by the function that they are testing, even if there is only a single test within the nested scope. This makes it easier to add additional tests later.
 * Only the inner-level tests themselves should be ended with `test.end()`. The outer-level test scope should not be ended.
 * Inner-level test scopes should be separated by a new line.
 
 #### Examples
 
-The test below is nested, even though there is only a single test within the nested scope.
+The test below is nested within the function name scope, even though there is only a single test within the nested scope.
 
 ```javascript
 test('functionName()', tester => {
