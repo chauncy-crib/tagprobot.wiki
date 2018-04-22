@@ -37,8 +37,10 @@ Prefer in-line comments to new-line comments, unless:
 
 #### Examples
 
+The first comment below is a new-line comment, because it documents the entire `for` loop scope even though it could fit as an in-line comment on the same line as the `for` loop.
+
 ```javascript
-// Take the value of baz, double it bar times, and then stop doubling it
+// Double baz bar times
 for (let foo = 0; foo < bar; foo++) {
   baz *= 2; // double baz
 }
