@@ -1,6 +1,8 @@
 ## Table of Contents
 
 * [Asserts](#asserts)
+* [Classes](#classes)
+  * [Methods](#methods)
 * [Comments](#comments)
   * [New-Line vs. In-Line](#new-line-vs-in-line)
   * [Capitalization](#capitalization)
@@ -26,6 +28,39 @@ If a variable `x` must be even:
 `assert(x % 2 === 0, 'x is not even');`
 
 Note that in this example, the assert does not say `x is odd`.
+
+## Classes
+
+### Methods
+
+* Use two new lines between class methods
+
+#### Examples
+
+The class below has two new lines between its methods.
+
+```javascript
+class Doge {
+  constructor(name) {
+    ...
+  }
+
+
+  suchBark() {
+    ...
+  }
+
+
+  muchWag() {
+    ...
+  }
+
+
+  wow() {
+    ...
+  }
+}
+```
 
 ## Comments
 
