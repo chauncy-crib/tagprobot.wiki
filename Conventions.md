@@ -25,7 +25,7 @@ All assert messages should state the current state of things if an error is thro
 ### Examples
 If a variable `x` must be greater than or equal to variable `y`:
 
-`assert(x >= y, 'x is less than y');`
+`assert(x >= y, 'x is not greater than or equal to y');`
 
 If a variable `x` must be even:
 
