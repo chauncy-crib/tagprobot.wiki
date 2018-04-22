@@ -36,7 +36,7 @@ Prefer in-line comments to new-line comments, unless the in-line comment would p
 #### Examples
 
 ```javascript
-// Double the value of baz bar times
+// Take the value of baz, double it bar times, and then stop doubling it
 for (let foo = 0; foo < bar; foo++) {
   baz *= 2; // double baz
 }
