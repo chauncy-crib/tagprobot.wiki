@@ -16,6 +16,7 @@
   * [New-Lines](#new-lines-1)
 * [Tests](#tests)
   * [Nesting](#nesting)
+  * [New-Lines](#new-lines-2)
 
 ## Asserts
 
@@ -173,7 +174,6 @@ Functions should have two new-lines between them.
 
 * All tests should be nested by the function that they are testing, even if there is only a single test within the nested scope. This makes it easier to add additional tests later.
 * Only the inner-level tests themselves should be ended with `test.end()`. The outer-level test scope should not be ended.
-* Inner-level test scopes should be separated by a new-line.
 
 #### Examples
 
@@ -204,6 +204,34 @@ test('functionName()', tester => {
 
   tester.test('test case 3 description', t => {
     ...
+    t.end();
+  });
+});
+```
+
+### New-Lines
+
+* Tests should follow the format of setup, asserts, and cleanup (with one new-line between each of these three sections).
+* Inner-level test scopes should be separated by a new-line.
+* Outer-level test scopes should be separated by two new-lines.
+
+#### Examples
+
+The test below shows the sections, each separated by a single new-line.
+
+```javascript
+test('functionName()', tester => {
+  tester.test('test case 1 description', t => {
+    // Setup
+    const mockVar = sinon.spy();
+    FileNameReqireAPI.__Rewire__('var', mockVar);
+
+    // Asserts
+    functionName();
+    t.is(var, 7);
+
+    // Cleanup
+    FileNameRewireAPI.__ResetDependency__('var');
     t.end();
   });
 });
