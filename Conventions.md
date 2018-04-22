@@ -31,7 +31,9 @@ Note that in this example, the assert does not say `x is odd`.
 
 ### New-Line vs. In-Line
 
-Prefer in-line comments to new-line comments, unless the in-line comment would push the line over the 100 character limit.
+Prefer in-line comments to new-line comments, unless:
+* the in-line comment would push the line over the 100 character limit.
+* you are commenting an entire scope, such as an entire `if` statement, `for` loop, or function.
 
 #### Examples
 
