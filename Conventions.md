@@ -3,12 +3,16 @@
 * [Asserts](#asserts)
 * [Classes](#classes)
   * [Methods](#methods)
+    * [Docstrings](#docstrings)
+    * [New-Lines](#new-lines)
 * [Comments](#comments)
   * [New-Line vs. In-Line](#new-line-vs-in-line)
   * [Capitalization](#capitalization)
   * [Function Docstrings](#function-docstrings)
   * [Indentation](#indentation)
 * [Commit Messages](#commit-messages)
+* [Functions](#functions)
+  * [Docstrings](#docstrings-1)
 * [Tests](#tests)
   * [Nesting](#nesting)
 
@@ -33,11 +37,17 @@ Note that in this example, the assert does not say `x is odd`.
 
 ### Methods
 
-* Use two new lines between class methods
+#### Docstrings
 
-#### Examples
+See [Functions: Docstrings](#docstrings-1).
 
-The class below has two new lines between its methods.
+#### New-Lines
+
+Use two new-lines between class methods.
+
+##### Examples
+
+The class below has two new-lines between its methods.
 
 ```javascript
 class Doge {
@@ -87,11 +97,7 @@ Capitalize new-line comments. Do not capitalize in-line comments
 
 ### Function Docstrings
 
-Follow the JSDoc convention for function-level comments.
-
-#### Examples
-
-See JSDoc's conventions on [param](http://usejsdoc.org/tags-param.html) and [return](http://usejsdoc.org/tags-returns.html).
+See [Functions: Docstrings](#docstrings-1).
 
 ### Indentation
 
@@ -146,13 +152,23 @@ The commit message below refers to a class method in the format of `ClassName.me
 192: update Fruit.eat() to run more efficiently
 ```
 
+## Functions
+
+### Docstrings
+
+Follow the JSDoc convention for function-level comments.
+
+#### Examples
+
+See JSDoc's conventions on [param](http://usejsdoc.org/tags-param.html) and [return](http://usejsdoc.org/tags-returns.html).
+
 ## Tests
 
 ### Nesting
 
 * All tests should be nested by the function that they are testing, even if there is only a single test within the nested scope. This makes it easier to add additional tests later.
 * Only the inner-level tests themselves should be ended with `test.end()`. The outer-level test scope should not be ended.
-* Inner-level test scopes should be separated by a new line.
+* Inner-level test scopes should be separated by a new-line.
 
 #### Examples
 
@@ -167,7 +183,7 @@ test('functionName()', tester => {
 });
 ```
 
-Below, only the inner-level test scopes are ended (the outer level `tester` scope is not ended) and each inner-level test scope is separated by a new line.
+Below, only the inner-level test scopes are ended (the outer level `tester` scope is not ended) and each inner-level test scope is separated by a new-line.
 
 ```javascript
 test('functionName()', tester => {
