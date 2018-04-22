@@ -13,6 +13,7 @@
 * [Commit Messages](#commit-messages)
 * [Functions](#functions)
   * [Docstrings](#docstrings-1)
+  * [New-Lines](#new-lines-1)
 * [Tests](#tests)
   * [Nesting](#nesting)
 
@@ -161,6 +162,10 @@ Follow the JSDoc convention for function-level comments.
 #### Examples
 
 See JSDoc's conventions on [param](http://usejsdoc.org/tags-param.html) and [return](http://usejsdoc.org/tags-returns.html).
+
+### New-Lines
+
+Functions should have two new-lines between them.
 
 ## Tests
 
