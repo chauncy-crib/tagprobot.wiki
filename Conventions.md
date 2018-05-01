@@ -39,6 +39,10 @@ Note that in this example, the assert does not say `x is odd`.
 
 ### Methods
 
+#### Names
+
+Err on the side of having function names specify what the input type(s) are, and what the resulting function does. A docstring and appropriate `@param`, `@returns` tags are appropriate substitutes for a self-documenting function name, though self-documenting code is preferred.
+
 #### Docstrings
 
 See [Functions: Docstrings](#docstrings-1).
