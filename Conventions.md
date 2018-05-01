@@ -12,8 +12,8 @@
   * [Indentation](#indentation)
 * [Commit Messages](#commit-messages)
 * [Functions](#functions)
-  * [Names](#names)
   * [Docstrings](#docstrings-1)
+  * [Names](#names)
   * [New-Lines](#new-lines-1)
 * [Tests](#tests)
   * [Nesting](#nesting)
@@ -161,13 +161,13 @@ The commit message below refers to a class method in the format of `ClassName.me
 
 Follow the JSDoc convention for function-level comments.
 
-#### Names
-
-Err on the side of having function names specify what the input type(s) are, and what the resulting function does. A docstring and appropriate `@param`, `@returns` tags are appropriate substitutes for a self-documenting function name, though self-documenting code is preferred.
-
 #### Examples
 
 See JSDoc's conventions on [param](http://usejsdoc.org/tags-param.html) and [return](http://usejsdoc.org/tags-returns.html).
+
+### Names
+
+Err on the side of having function names specify what the input type(s) are, and what the resulting function does. A docstring and appropriate `@param`, `@returns` tags are appropriate substitutes for a self-documenting function name, though self-documenting code is preferred.
 
 ### New-Lines
 
