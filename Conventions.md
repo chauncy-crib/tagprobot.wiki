@@ -3,7 +3,6 @@
 * [Asserts](#asserts)
 * [Classes](#classes)
   * [Methods](#methods)
-    * [Names](#names)
     * [Docstrings](#docstrings)
     * [New-Lines](#new-lines)
 * [Comments](#comments)
@@ -13,6 +12,7 @@
   * [Indentation](#indentation)
 * [Commit Messages](#commit-messages)
 * [Functions](#functions)
+  * [Names](#names)
   * [Docstrings](#docstrings-1)
   * [New-Lines](#new-lines-1)
 * [Tests](#tests)
@@ -39,10 +39,6 @@ Note that in this example, the assert does not say `x is odd`.
 ## Classes
 
 ### Methods
-
-#### Names
-
-Err on the side of having function names specify what the input type(s) are, and what the resulting function does. A docstring and appropriate `@param`, `@returns` tags are appropriate substitutes for a self-documenting function name, though self-documenting code is preferred.
 
 #### Docstrings
 
@@ -164,6 +160,10 @@ The commit message below refers to a class method in the format of `ClassName.me
 ### Docstrings
 
 Follow the JSDoc convention for function-level comments.
+
+#### Names
+
+Err on the side of having function names specify what the input type(s) are, and what the resulting function does. A docstring and appropriate `@param`, `@returns` tags are appropriate substitutes for a self-documenting function name, though self-documenting code is preferred.
 
 #### Examples
 
