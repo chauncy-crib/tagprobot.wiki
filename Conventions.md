@@ -3,6 +3,7 @@
 * [Asserts](#asserts)
 * [Classes](#classes)
   * [Methods](#methods)
+    * [Names](#names)
     * [Docstrings](#docstrings)
     * [New-Lines](#new-lines)
 * [Comments](#comments)
