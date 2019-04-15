@@ -1,6 +1,6 @@
 ## Installation
 1. [Install nvm](https://github.com/creationix/nvm#install-script) to manage your node versions.
-2. Restart your bash session and install node using nvm: `nvm install node`
+2. Restart your bash session and install node using nvm: `nvm install 10.15.3` (note, this is the node version we currently use in CI. Other versions are not guaranteed to be functional).
 3. In the root directory of this repo, install the node packages, including webpack: `npm install`
 
 ## Testing the App
